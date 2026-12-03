@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Homie AI</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"></head>
+<body><main style="text-align:center;padding-top:20vh"><h1>Homie AI</h1><p id="m" class="mut">กำลังส่งกลับไปที่โปรแกรม Homie AI…</p></main>
+<script>
+(function(){var q=new URLSearchParams(location.search),s=q.get('state')||'',port=(s.split('.')[0]||'');
+if(!/^\d{2,5}$/.test(port)){document.getElementById('m').textContent='ลิงก์ไม่ถูกต้อง กลับไปกดเชื่อมเพจในโปรแกรมใหม่';return}
+var p=new URLSearchParams();['code','state','error','error_description'].forEach(function(k){if(q.get(k))p.set(k,q.get(k))});
+location.replace('http://localhost:'+port+'/fb/callback?'+p.toString());})();
+</script></body></html>
